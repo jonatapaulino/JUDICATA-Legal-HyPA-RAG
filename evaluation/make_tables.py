@@ -43,7 +43,7 @@ def table(name, header, rows, caption, label, types, note=None, wide=False, grou
     n = len(header)
     assert len(types) == n, (name, types, header)
     assert len(caption.split()) <= 12, caption
-    out = [r"\begin{table}[!t]"]
+    out = [r"\begin{table}[!ht]"]
     out += [r"\centering", rf"\caption{{{{\bf {caption}.}}}}", rf"\label{{{label}}}", r"\footnotesize",
             rf"\begin{{tabularx}}{{\linewidth}}{{{types}}}", r"\toprule"]
     if groups:
